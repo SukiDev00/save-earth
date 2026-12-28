@@ -1,0 +1,12 @@
+{
+  "name": "save-earth-game",
+  "description": "Save Earth, a strategy and story game about planet Earth, played with Claude.",
+  "owner": { "name": "Save Earth" },
+  "plugins": [
+    {
+      "name": "save-earth",
+      "source": "./plugins/save-earth",
+      "description": "Lead a civilization in any of seven eras, or be an evil, neutral or benevolent AI. Type any action, and it is played out exactly as you wrote it."
+    }
+  ]
+}
