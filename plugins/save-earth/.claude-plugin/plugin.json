@@ -1,0 +1,8 @@
+{
+  "name": "save-earth",
+  "displayName": "Save Earth",
+  "version": "1.0.0",
+  "description": "A strategy and story game about planet Earth. Lead a civilization in any of seven eras, or be an evil, neutral or benevolent AI. Type any action, and it is played out exactly as you wrote it.",
+  "author": { "name": "Save Earth" },
+  "keywords": ["game", "strategy", "story", "simulation", "earth"]
+}
